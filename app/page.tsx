@@ -32,7 +32,7 @@ export default function HomePage() {
               </h1>
               
               <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto text-pretty">
-                Stake your LP tokens in Genesis Farms and earn HALV rewards. Built on PulseChain with Bitcoin-inspired tokenomics.
+                Stake your LP tokens in the Genesis Farm and earn epoch-based HALV rewards after emissions are synced. Built on PulseChain with Bitcoin-inspired tokenomics.
               </p>
               
               <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -57,7 +57,7 @@ export default function HomePage() {
           <div className="text-center space-y-4 mb-16">
             <h2 className="text-3xl md:text-4xl font-bold">Why Choose Halven?</h2>
             <p className="text-muted-foreground max-w-2xl mx-auto">
-              Built with security and sustainability in mind, inspired by Bitcoin&apos;s proven tokenomics.
+              Built with transparent smart contracts and sustainability in mind, inspired by Bitcoin&apos;s proven tokenomics.
             </p>
           </div>
 
@@ -66,7 +66,7 @@ export default function HomePage() {
               {
                 icon: Shield,
                 title: "Secure Smart Contracts",
-                description: "Audited and battle-tested contracts ensuring your funds are safe.",
+                description: "Transparent smart contracts designed for staking and emission tracking.",
                 color: "from-pulse-pink to-pulse-purple",
               },
               {
@@ -78,7 +78,7 @@ export default function HomePage() {
               {
                 icon: TrendingUp,
                 title: "Earn HALV Rewards",
-                description: "Stake your LP tokens in Genesis Farms to earn HALV emissions.",
+                description: "Stake your LP tokens in the Genesis Farm to earn HALV after epoch emissions are synced.",
                 color: "from-pulse-purple to-pulse-pink",
               },
               {
@@ -108,7 +108,7 @@ export default function HomePage() {
             <CardContent className="relative py-12 md:py-16 text-center space-y-6">
               <h2 className="text-3xl md:text-4xl font-bold">Ready to Start Earning?</h2>
               <p className="text-muted-foreground max-w-xl mx-auto">
-                Connect your wallet and start staking LP tokens to earn HALV rewards.
+                Connect your wallet and stake LP tokens to participate in synced, epoch-based HALV rewards.
               </p>
               <Button asChild size="lg" className="bg-gradient-to-r from-pulse-pink to-pulse-purple hover:opacity-90 text-primary-foreground px-8">
                 <Link href="/genesis-farm">
