@@ -1,0 +1,108 @@
+export const genesisFarmAbi = [
+  {
+    type: "function",
+    name: "deposit",
+    stateMutability: "nonpayable",
+    inputs: [
+      { name: "pid", type: "uint256" },
+      { name: "amount", type: "uint256" },
+    ],
+    outputs: [],
+  },
+  {
+    type: "function",
+    name: "withdraw",
+    stateMutability: "nonpayable",
+    inputs: [
+      { name: "pid", type: "uint256" },
+      { name: "amount", type: "uint256" },
+    ],
+    outputs: [],
+  },
+  {
+    type: "function",
+    name: "harvest",
+    stateMutability: "nonpayable",
+    inputs: [{ name: "pid", type: "uint256" }],
+    outputs: [],
+  },
+  {
+    type: "function",
+    name: "emergencyWithdraw",
+    stateMutability: "nonpayable",
+    inputs: [{ name: "pid", type: "uint256" }],
+    outputs: [],
+  },
+  {
+    type: "function",
+    name: "pendingReward",
+    stateMutability: "view",
+    inputs: [
+      { name: "pid", type: "uint256" },
+      { name: "account", type: "address" },
+    ],
+    outputs: [{ type: "uint256" }],
+  },
+  {
+    type: "function",
+    name: "userInfo",
+    stateMutability: "view",
+    inputs: [
+      { name: "pid", type: "uint256" },
+      { name: "account", type: "address" },
+    ],
+    outputs: [
+      { name: "amount", type: "uint256" },
+      { name: "rewardDebt", type: "uint256" },
+      { name: "pendingSaved", type: "uint256" },
+    ],
+  },
+  {
+    type: "function",
+    name: "poolInfo",
+    stateMutability: "view",
+    inputs: [{ name: "pid", type: "uint256" }],
+    outputs: [
+      { name: "lpToken", type: "address" },
+      { name: "allocPoint", type: "uint256" },
+      { name: "lastRewardBalance", type: "uint256" },
+      { name: "accRewardPerShare", type: "uint256" },
+      { name: "totalStaked", type: "uint256" },
+      { name: "active", type: "bool" },
+    ],
+  },
+  {
+    type: "function",
+    name: "poolLength",
+    stateMutability: "view",
+    inputs: [],
+    outputs: [{ type: "uint256" }],
+  },
+  {
+    type: "function",
+    name: "totalAllocPoint",
+    stateMutability: "view",
+    inputs: [],
+    outputs: [{ type: "uint256" }],
+  },
+  {
+    type: "function",
+    name: "emergencyWithdrawEnabled",
+    stateMutability: "view",
+    inputs: [],
+    outputs: [{ type: "bool" }],
+  },
+  {
+    type: "function",
+    name: "syncRewards",
+    stateMutability: "nonpayable",
+    inputs: [],
+    outputs: [],
+  },
+  {
+    type: "event",
+    name: "RewardsSyncSkipped",
+    inputs: [{ name: "reason", type: "string", indexed: false }],
+    anonymous: false,
+  },
+] as const
